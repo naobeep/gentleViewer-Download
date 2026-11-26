@@ -1,0 +1,89 @@
+﻿GentleViewer 利用規約（フリーウェア）
+
+Copyright (c) 2026 naobeep
+
+GentleViewer（以下「本ソフトウェア」）は、無料で使えるソフトウェア（フリーウェア）です。
+本ソフトウェアを使った時点で、この規約に同意したものとみなします。
+
+1. 使用
+   個人・法人、商用・非商用を問わず、無料で使えます。台数の制限はありません。
+
+2. 再配布
+   配布物（ZIP・インストーラー）を改変せず、無償で配る場合に限り、再配布できます。
+   本ソフトウェアの販売、ほかの製品へ組み込んでの配布、改変したものの配布はできません。
+
+3. 禁止事項
+   本ソフトウェアの改変、逆コンパイル・逆アセンブルなどのリバースエンジニアリング
+   （法令で認められる範囲を除く）、著作権表示の削除はできません。
+
+4. 無保証
+   本ソフトウェアは「現状のまま」提供され、明示・黙示を問わず、いかなる保証もありません。
+   不具合の修正やサポートを行う義務を、作者は負いません。
+
+5. 免責
+   本ソフトウェアの使用または使用できなかったことによって生じたいかなる損害
+   （データの消失、ファイルの移動・削除による損害、閲覧内容が他人に知られたことによる損害を含む）
+   についても、作者は責任を負いません。「ボスが来た」機能・画面キャプチャからの除外などの
+   プライバシー保護の機能は、閲覧内容を他人に知られないことを保証するものではありません。
+
+6. コンテンツ
+   本ソフトウェアは閲覧のための道具です。閲覧するコンテンツの著作権その他の権利は、
+   利用者の責任で尊重してください。
+
+7. 第三者のソフトウェア
+   本ソフトウェアには、第三者のソフトウェア（.NET、SharpCompress、WebView2 SDK など）が
+   含まれています。それらには、それぞれのライセンスが適用されます。
+   詳しくは同梱の THIRD-PARTY-NOTICES.txt をご覧ください。
+
+8. 規約の変更
+   この規約は予告なく変更することがあります。変更後の規約は、新しい版の配布物に含めます。
+
+配布元: https://github.com/naobeep/gentleViewer-Download
+
+
+----------------------------------------------------------------------
+GentleViewer License Agreement (Freeware)
+
+Copyright (c) 2026 naobeep
+
+GentleViewer (the "Software") is freeware. By using the Software, you agree to
+these terms. If the Japanese and English versions differ, the Japanese version
+prevails.
+
+1. Use
+   You may use the Software free of charge, for personal or commercial purposes,
+   on any number of computers.
+
+2. Redistribution
+   You may redistribute the distribution files (ZIP or installer) only unmodified
+   and free of charge. You may not sell the Software, bundle it with other
+   products, or distribute modified versions.
+
+3. Restrictions
+   You may not modify, decompile, disassemble or otherwise reverse engineer the
+   Software (except to the extent permitted by law), or remove copyright notices.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. The author has no obligation to fix defects or provide support.
+
+5. Limitation of liability
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DAMAGES arising from the use of
+   or inability to use the Software, including loss of data, damage caused by
+   moving or deleting files, or what you view becoming known to others. The
+   privacy features (such as the boss key and capture exclusion) do not guarantee
+   that what you view stays hidden from others.
+
+6. Content
+   The Software is a viewing tool. You are responsible for respecting the
+   copyright and other rights of the content you view.
+
+7. Third-party software
+   The Software includes third-party software (.NET, SharpCompress, WebView2 SDK
+   and others) under their own licenses. See THIRD-PARTY-NOTICES.txt.
+
+8. Changes
+   These terms may change without notice. Updated terms are included with new
+   releases.
+
+Download: https://github.com/naobeep/gentleViewer-Download
