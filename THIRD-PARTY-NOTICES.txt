@@ -10,6 +10,9 @@ GentleViewer includes the following third-party software under the licenses belo
   For third-party components of the .NET Runtime, see THIRD-PARTY-NOTICES-dotnet.txt.
 - SharpCompress                                 MIT License
 - Microsoft.Web.WebView2 (WebView2 SDK)         BSD-style license (Microsoft)
+- Windows SDK projection for .NET              Microsoft Windows SDK license terms
+  (Microsoft.Windows.SDK.NET.dll)
+- C#/WinRT runtime (WinRT.Runtime.dll)          MIT License
 
 インストーラーは、Microsoft Edge WebView2 Runtime（Microsoft のソフトウェア）を、PC に入っていない場合に
 インストールします。WebView2 Runtime には Microsoft のライセンス条項が適用されます。
@@ -194,3 +197,44 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---------------------------------------------------------
+
+
+----------------------------------------------------------------------
+Windows SDK projection for .NET (Microsoft.Windows.SDK.NET.dll)
+https://aka.ms/WinSDKProjectURL
+----------------------------------------------------------------------
+
+PDF の表示に使う Windows の機能（Windows.Data.Pdf）を .NET から呼ぶための、Microsoft の部品です。
+Microsoft Windows SDK のライセンス条項が適用されます。
+A Microsoft component used to call Windows features (Windows.Data.Pdf, for showing PDFs) from .NET.
+It is licensed under the Microsoft Windows SDK license terms: https://aka.ms/WinSDKLicenseURL
+
+© Microsoft Corporation. All rights reserved.
+
+
+----------------------------------------------------------------------
+C#/WinRT (WinRT.Runtime.dll)
+https://github.com/microsoft/CsWinRT
+----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
