@@ -1,5 +1,5 @@
 <!-- markdownlint-disable-next-line MD033 MD041 -->
-<p align="center"><img src="images/icon.png" alt="GentleViewer アイコン" width="128" height="128"></p>
+<p align="center"><img src="images/512-3.png" alt="GentleViewer アイコン" width="128" height="128"></p>
 
 # GentleViewer
 
