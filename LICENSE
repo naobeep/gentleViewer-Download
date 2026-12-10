@@ -1,8 +1,8 @@
-﻿GentleViewer 利用規約（フリーウェア）
+﻿GENDEN 利用規約（フリーウェア）
 
 Copyright (c) 2026 naobeep
 
-GentleViewer（以下「本ソフトウェア」）は、無料で使えるソフトウェア（フリーウェア）です。
+GENDEN（旧名 GentleViewer。以下「本ソフトウェア」）は、無料で使えるソフトウェア（フリーウェア）です。
 本ソフトウェアを使った時点で、この規約に同意したものとみなします。
 
 1. 使用
@@ -14,7 +14,7 @@ GentleViewer（以下「本ソフトウェア」）は、無料で使えるソ�
 
 3. 禁止事項
    本ソフトウェアの改変、逆コンパイル・逆アセンブルなどのリバースエンジニアリング
-   （法令で認められる範囲を除く）、著作権表示の削除はできません。
+   （法令で認められる範囲と、7条で認めるものを除く）、著作権表示の削除はできません。
 
 4. 無保証
    本ソフトウェアは「現状のまま」提供され、明示・黙示を問わず、いかなる保証もありません。
@@ -31,9 +31,12 @@ GentleViewer（以下「本ソフトウェア」）は、無料で使えるソ�
    利用者の責任で尊重してください。
 
 7. 第三者のソフトウェア
-   本ソフトウェアには、第三者のソフトウェア（.NET、SharpCompress、WebView2 SDK など）が
-   含まれています。それらには、それぞれのライセンスが適用されます。
+   本ソフトウェアには、第三者のソフトウェア（.NET、SharpCompress、WebView2 SDK、LibVLC など）が
+   含まれています。それらには、この規約ではなく、それぞれのライセンスが適用されます。
    詳しくは同梱の THIRD-PARTY-NOTICES.txt をご覧ください。
+   GNU LGPL で配布されているライブラリ（LibVLC・LibVLCSharp）については、2条・3条にかかわらず、
+   利用者が自分で使うために改変・差し替えること、およびその改変の不具合を調べるための
+   リバースエンジニアリングを認めます。
 
 8. 規約の変更
    この規約は予告なく変更することがあります。変更後の規約は、新しい版の配布物に含めます。
@@ -42,11 +45,11 @@ GentleViewer（以下「本ソフトウェア」）は、無料で使えるソ�
 
 
 ----------------------------------------------------------------------
-GentleViewer License Agreement (Freeware)
+GENDEN License Agreement (Freeware)
 
 Copyright (c) 2026 naobeep
 
-GentleViewer (the "Software") is freeware. By using the Software, you agree to
+GENDEN (formerly GentleViewer; the "Software") is freeware. By using the Software, you agree to
 these terms. If the Japanese and English versions differ, the Japanese version
 prevails.
 
@@ -61,7 +64,8 @@ prevails.
 
 3. Restrictions
    You may not modify, decompile, disassemble or otherwise reverse engineer the
-   Software (except to the extent permitted by law), or remove copyright notices.
+   Software (except to the extent permitted by law or by section 7), or remove
+   copyright notices.
 
 4. No warranty
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
@@ -79,8 +83,12 @@ prevails.
    copyright and other rights of the content you view.
 
 7. Third-party software
-   The Software includes third-party software (.NET, SharpCompress, WebView2 SDK
-   and others) under their own licenses. See THIRD-PARTY-NOTICES.txt.
+   The Software includes third-party software (.NET, SharpCompress, WebView2 SDK,
+   LibVLC and others), which is licensed under its own licenses, not these terms.
+   See THIRD-PARTY-NOTICES.txt. Notwithstanding sections 2 and 3, for the libraries
+   distributed under the GNU LGPL (LibVLC and LibVLCSharp), you may modify or
+   replace them for your own use and reverse engineer the Software to debug such
+   modifications.
 
 8. Changes
    These terms may change without notice. Updated terms are included with new
